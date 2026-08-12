@@ -1,0 +1,74 @@
+body {
+    font-family: "Futura", Futura, sans-serif;
+    line-height: 1.6;
+    color: #111;
+    margin: 0;
+    padding: 20px;
+    
+    background-image: url(chihirospin.gif);
+    background-size: contain;
+    background-position: center;
+    background-color: #1a1a1a; /* Fallback just in case */
+}
+
+/* Black and red colour schemes because Kagurabachi is primarily that but also Hokazono please learn other colours cause what is this*/
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgba(15, 15, 15, 0.9);
+    color: #fff;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border-bottom: 4px solid #b30000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #ccc;
+    font-style: italic;
+}
+
+.post {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.post h2 {
+    margin-top: 0;
+}
+
+.post a {
+    text-decoration: none;
+    color: #b30000; 
+}
+
+.post a:hover {
+    text-decoration: underline;
+}
+
+.date {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: rgba(15, 15, 15, 0.9);
+    color: #ccc;
+    border-radius: 8px;
+    border-top: 2px solid #b30000;
+}
